@@ -80,4 +80,4 @@ See [minutes from recent meetings](https://github.com/firedrakeproject/firedrake
 
 ## Date of next meeting
 
-[2020-04-03 14:00UTC](./Thetis-meeting-agenda-2020-04-03)
+[2020-04-03 14:00UTC](./Thetis-meeting-agenda-2020-04-03).
