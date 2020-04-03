@@ -1,4 +1,4 @@
-Date/time of meeting 2020-04-03 14:00 UTC+1 (BST)
+Date/time of meeting 2020-04-03 13:00 UTC (14:00 BST)
 
 [Previous meeting minutes](./Thetis-meeting-agenda-20-03-2020)
 
