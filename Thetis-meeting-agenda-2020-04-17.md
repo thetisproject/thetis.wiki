@@ -13,7 +13,7 @@ See [tracer-timesteppers](https://github.com/thetisproject/thetis/tree/tracer-ti
 
 ### Tuomas: Progress on wetting-drying, pressure gradient cancellation method, conservative swe, HLL fluxes
 
-See Slack for Balzano test video. Current implementation is sufficient for drying phase, but there is a problem with wetting case.
+See Slack for Balzano test video. Cancelling pressure gradient term is sufficient for drying phase, but there is a problem with wetting case.
 
 Roe fluxes can dry out a cell, whereas HLL would not.
 
