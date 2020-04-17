@@ -4,9 +4,16 @@ Date/time of meeting 2020-04-17 13:00 UTC (14:00 BST)
 
 # Minutes
 
+Present: David Ham, Tuomas Karna, Stephan Kramer, Mariana Clare, Koki Sagiyama, Joe Wallwork
+
 ### Koki: `ufl.Filtered`
 
+See https://github.com/firedrakeproject/firedrake/issues/1648 for discussion of the coefficient-like `Filtered` object introduced by KS.
 
+Filtering conceptually similar to indexing.
+Allows assembly of certain Jacobian rows or certain residual components.
+
+Will allow us to solve problems on sub-domains.
 
 ### Joe: tracer timesteppers
 
