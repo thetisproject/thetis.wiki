@@ -19,7 +19,7 @@ Roe fluxes can dry out a cell, whereas HLL would not.
 
 All the pieces are there for a very good wetting and drying scheme, but it might be quite slow due to the slope limiters. Also not obvious how to extend to implicit time integrators.
 
-### `interpolate` in adjoint
+### Stephan: `interpolate` in adjoint
 
 SK asked about the status.
 
