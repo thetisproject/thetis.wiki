@@ -4,4 +4,6 @@ Date/time of meeting 2020-05-01 13:00 UTC (14:00 BST)
 
 # Agenda
 
-...
+* MPE Firedrake tutorial 13th May.
+
+* Time integration of diagnostic variables.
