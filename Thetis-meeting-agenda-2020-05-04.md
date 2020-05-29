@@ -33,4 +33,4 @@ SK: Creating a generic coupled time integrator for sediment transport model coul
 TK: Would it be useful as a generic tool or better left as an example?
 
 ## Time/date of next meeting:
-[2020-05-15 13:00 UTC (14:00 BST)](./Thetis-meeting-agenda-2020-05-15)
+[2020-05-15 13:00 UTC (14:00 BST)](./Thetis-meeting-agenda-2020-05-29)
