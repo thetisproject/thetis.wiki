@@ -4,7 +4,7 @@ Date/time of meeting 2020-05-29 13:00 UTC (14:00 BST)
 
 # Present
 
-David Ham, Stephan Kramer, Tuomas Karna, Matt Piggott, Athanasios Angeloudis, Joe Wallwork
+David Ham, Stephan Kramer, Tuomas Karna, Matt Piggott, Athanasios Angeloudis, Mariana Clare, Joe Wallwork
 
 
 # Minutes
@@ -27,3 +27,11 @@ David Ham, Stephan Kramer, Tuomas Karna, Matt Piggott, Athanasios Angeloudis, Jo
 
 
 ## Linear SW (Joe)
+
+* Noticed `use_nonlinear_equations` option to Thetis shallow water solver doesn't actually give linear equations, but just drops the nonlinear advection term.
+
+# Next meeting
+
+Date/time of meeting 2020-06-12 13:00 UTC (14:00 BST)
+
+[Wiki page](./Thetis-meeting-agenda-2020-06-12)
