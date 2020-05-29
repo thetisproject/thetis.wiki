@@ -29,6 +29,7 @@ David Ham, Stephan Kramer, Tuomas Karna, Matt Piggott, Athanasios Angeloudis, Ma
 ## Linear SW (Joe)
 
 * Noticed `use_nonlinear_equations` option to Thetis shallow water solver doesn't actually give linear equations, but just drops the nonlinear advection term.
+* SK: The `DepthExpression` is also modified under the hood, so the only nonlinearities come from additional terms such as quadratic drag.
 
 # Next meeting
 
