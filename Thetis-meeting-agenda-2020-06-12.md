@@ -24,3 +24,5 @@ David Ham, Lawrence Mitchell, Stephan Kramer, Joe Wallwork, Tuomas Kärnä
 ## Next meeting
 
 Date/time of meeting 2020-06-26 13:00 UTC (14:00 BST)
+
+[Wiki page](./Thetis-meeting-agenda-2020-06-26)
