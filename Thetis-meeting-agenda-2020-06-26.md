@@ -6,7 +6,7 @@ Date/time of meeting 2020-06-26 13:00 UTC (14:00 BST)
 
 ## Present
 
-Stephan, Mariana, Than, Tuomas
+Stephan Kramer, Athanasios Angeloudis, Mariana Clare, Tuomas Karna
 
 ## Issue [208](https://github.com/thetisproject/thetis/issues/208): Broken CG outputs
 
