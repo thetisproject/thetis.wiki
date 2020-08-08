@@ -14,4 +14,4 @@ Mariana and Stephan will implement updates to the pull request. More work is nee
 
 ## Date of next meeting
 
-[2020-08-07 13:00UTC (14:00BST)](./Thetis-meeting-agenda-2020-08-07).
+[2020-08-22 13:00UTC (14:00BST)](./Thetis-meeting-agenda-2020-08-22).
