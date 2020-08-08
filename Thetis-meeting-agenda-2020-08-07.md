@@ -2,6 +2,16 @@ Date/time of meeting 2020-08-07 13:00 UTC (14:00 BST)
 
 [Previous meeting minutes](./Thetis-meeting-agenda-2020-07-24)
 
-# Agenda
+# Minutes
 
-* Tracer_Example pull request (Mariana and Stephan)
+## Present
+
+Stephan Kramer, Tuomas Kärnä, Mariana Clare, Joe Wallwork, Athanasios Angeloudis, ...
+
+## Tracer_Example pull request
+
+Mariana and Stephan will implement updates to the pull request. More work is needed to support arbitrary number of tracers.
+
+## Date of next meeting
+
+[2020-08-07 13:00UTC (14:00BST)](./Thetis-meeting-agenda-2020-08-07).
