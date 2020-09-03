@@ -16,4 +16,4 @@ Proposal approved
 
 ## Date of next meeting
 
-[2020-09-18 10:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-09-18
+[2020-09-18 10:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-09-18)
