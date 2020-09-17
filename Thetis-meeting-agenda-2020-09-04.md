@@ -4,15 +4,13 @@ Date/time of meeting 2020-09-04 10:00 UTC (11:00 BST)
 
 # Minutes
 
-## Present
-
-# Agenda
-
 ## Variable layers/z-layers (Stephan)
-What is the status of this? IIRC @wence implemented variable layers, but we have not done anything with it yet to test it. Are there known, unresolved issues?
+
+Stephan has been testing variable layers and found some issues in Firedrake. 
 
 ## Checkpointing, improved IO in Firedrake
-Proposal approved
+
+Proposal has been approved.
 
 ## Date of next meeting
 
