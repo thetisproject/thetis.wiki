@@ -1,0 +1,1 @@
+* using the adjoint with thetis (specifically has anyone tried using the most recent version of firedrake adjoint)
