@@ -5,6 +5,7 @@ Date/time of meeting 2020-09-18 10:00 UTC (11:00 BST)
 # Agenda
 
 * using the adjoint with thetis (specifically has anyone tried using the most recent version of firedrake adjoint) [Mariana]
+* Traitlets issue [#223](https://github.com/thetisproject/thetis/issues/223)
 
 ## Date of next meeting
 
