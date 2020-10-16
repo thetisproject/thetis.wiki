@@ -22,4 +22,4 @@ Tuomas will submit a poster abstract on Thetis 3D, Mariana has also submitted an
 
 ## Date of next meeting
 
-[2020-10-16 10:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-10-16)
+[2020-10-30 10:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-10-16)
