@@ -23,4 +23,4 @@ Wei has added a PR on non-hydrostatic 2D solver. Stephan has been commenting. Br
 
 ## Date of next meeting
 
-[2020-11-13 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-11-13)
+[2020-11-27 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-11-27)
