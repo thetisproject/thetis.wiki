@@ -10,6 +10,8 @@ Date/time of meeting 2020-11-27 11:00 UTC (11:00 BST)
 
 ## 3D bottom friction parametrization (Tuomas)
 
+## SIPG parameter (Stephan)
+
 ## Date of next meeting
 
 [2020-12-11 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-12-11)
