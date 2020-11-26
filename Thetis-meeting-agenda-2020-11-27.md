@@ -6,7 +6,7 @@ Date/time of meeting 2020-11-27 11:00 UTC (11:00 BST)
 
 ## Support for BDM2-DG1 discretization (Tuomas)
 
-## Shallow water on the sphere (Tuomas)
+## Shallow water equations on the sphere (Tuomas)
 
 ## 3D bottom friction parametrization (Tuomas)
 
