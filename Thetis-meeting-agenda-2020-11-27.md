@@ -2,7 +2,9 @@ Date/time of meeting 2020-11-27 11:00 UTC (11:00 BST)
 
 [Previous meeting minutes](./Thetis-meeting-agenda-2020-10-30)
 
-# Agenda
+# Minutes
+
+Present: John Hill, David, Simon, Joe, Stephan, Mariana, Tuomas (minutes)
 
 ## Support for BDM2-DG1 discretization (Tuomas)
 
@@ -25,7 +27,7 @@ For the diffusion operator we use the SIPS interior penalty method by Epshteyn a
 ## Automatic wetting and drying parameter (Joe)
 
 PR #200 extends the 2D wetting-drying method to use automatically-computed, spatially-variable wetting-drying parameter.
-John Hill reports that it has been working well in practice, and can hence be merged.
+John Hill reports that it has been working well in practice, and can therefore be merged.
 
 ## Jenkins status (Tuomas)
 
