@@ -14,6 +14,8 @@ Date/time of meeting 2020-11-27 11:00 UTC (11:00 BST)
 
 ## Automatic wetting and drying parameter (Joe)
 
+## Jenkins status (Tuomas)
+
 ## Date of next meeting
 
 [2020-12-11 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2020-12-11)
