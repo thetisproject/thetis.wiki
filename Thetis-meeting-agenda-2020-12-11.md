@@ -18,6 +18,8 @@ Testing on Jenkins is very flaky at the moment. Possible fixes discussed here: h
 
 2D model description, Adjoint review, ...
 
+## Meander example pull request
+
 ## Date of next meeting
 
 [2021-01-22 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2021-01-22)
