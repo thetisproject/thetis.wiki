@@ -12,6 +12,11 @@ Testing on Jenkins is very flaky at the moment. Possible fixes discussed here: h
 
 ## Thetis on the sphere
 
+## Hybridized vertical diffusion 
+
+## Papers
+
+2D model description, Adjoint review, ...
 
 ## Date of next meeting
 
