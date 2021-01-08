@@ -7,7 +7,7 @@ Date/time of meeting 2020-12-11 11:00 UTC (11:00 BST)
 ## Jenkins status
 
 Testing on Jenkins is very flaky at the moment. Possible fixes discussed in [firedrake PR1935](https://github.com/firedrakeproject/firedrake/issues/1935).
-Proposed solution is two-fold: fix the exec permissions in `mpicc` etc files in `firedrake/bin` directory, and set global permissive `umask` in the containe's `/etc/bashrc` file. Stephan takes a look.
+Proposed solution is two-fold: fix the exec permissions in `mpicc` etc files in `firedrake/bin` directory, and set global permissive `umask` in the container's `/etc/bashrc` file. Stephan takes a look.
 
 ## Nonhydrostatic capability
 
@@ -39,4 +39,4 @@ Mariana's 2D sediment example [PR228](https://github.com/thetisproject/thetis/pu
 
 It was decided that we'll meet next on January 8th, and continue bi-weekly thereafter.
 
-[2022-01-08 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2022-01-08)
+[2021-01-08 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2021-01-08)
