@@ -12,4 +12,4 @@ Thetis tests are still failing due to [Firedrake MPI exec issue](https://github.
 
 ## Date of next meeting
 
-[2021-01-15 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2021-01-15)
+[2021-01-22 11:00UTC (11:00BST)](./Thetis-meeting-agenda-2021-01-22)
