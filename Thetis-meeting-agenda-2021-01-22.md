@@ -4,6 +4,9 @@ Date/time of meeting 2021-01-22 11:00 UTC (11:00 BST)
 
 # Agenda
 
+## 2D non-hydrostatic solver [PR225](https://github.com/thetisproject/thetis/pull/225)
+
+## Sharing experimental data in the repository
 
 ## Date of next meeting
 
