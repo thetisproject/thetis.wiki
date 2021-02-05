@@ -4,6 +4,7 @@ Date/time of meeting 2021-02-05 11:00 UTC
 
 # Agenda
 
+* Joe: Point discharge with diffusion example #230
 
 ## Date of next meeting
 
