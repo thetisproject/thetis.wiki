@@ -15,6 +15,8 @@ Date/time of meeting 2021-02-19 11:00 UTC
 * Updated interior penalty factor for diffusion (Tuomas)
   - new formulation uses length scale h=CellVolume/FacetArea which works with bendy
 
+* mesh adaptation eCSE proposal (Joe)
+
 ## Date of next meeting
 
 [2021-03-05 11:00UTC](./Thetis-meeting-agenda-2021-03-05)
