@@ -5,6 +5,7 @@ Date/time of meeting 2021-02-19 11:00 UTC
 
 # Agenda
 
+* Using bendy co-ordinates in thetis (Tuomas)
 
 ## Date of next meeting
 
