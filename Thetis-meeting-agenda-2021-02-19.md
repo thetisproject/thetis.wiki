@@ -15,7 +15,9 @@ Date/time of meeting 2021-02-19 11:00 UTC
 * Updated interior penalty factor for diffusion (Tuomas)
   - new formulation uses length scale h=CellVolume/FacetArea which works with bendy
 
-* mesh adaptation eCSE proposal (Joe)
+* Mesh adaptation eCSE proposal (Joe)
+
+* Question about adjoint BCs (Joe)
 
 * Updated publications on website (Tuomas)
 
