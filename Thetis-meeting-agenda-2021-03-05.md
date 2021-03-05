@@ -5,6 +5,7 @@ Date/time of meeting 2021-03-05 11:00 UTC
 # Minutes
 
 * Continuous adjoint for 2D model - see #234 (Joe)
+* Test suite memory consumption (Tuomas)
 
 ## Date of next meeting
 
