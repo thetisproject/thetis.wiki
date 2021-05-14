@@ -5,6 +5,8 @@ Date/time of meeting 2021-05-14 11:00 BST
 # Agenda
 
 * Sediment slide mechanism pull request (Mariana)
+* Thetis-how-to
+* Parallel netCDF outputs (Tuomas)
  
 ## Date of next meeting
 
