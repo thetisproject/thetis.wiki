@@ -1,0 +1,10 @@
+Date/time of meeting 2021-05-14 11:00 BST
+
+[Previous meeting minutes](./Thetis-meeting-agenda-2021-04-16)
+
+# Agenda
+
+ 
+## Date of next meeting
+
+[2021-05-28 11:00 BST](./Thetis-meeting-agenda-2021-05-28)
