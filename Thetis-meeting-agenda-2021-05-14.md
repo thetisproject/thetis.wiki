@@ -29,4 +29,4 @@ The netcdf4-python package however needs to be built manually with the right fla
  
 ## Date of next meeting
 
-[2021-05-28 11:00 BST](./Thetis-meeting-agenda-2021-05-28)
+[2021-06-11 11:00 BST](./Thetis-meeting-agenda-2021-06-11)
