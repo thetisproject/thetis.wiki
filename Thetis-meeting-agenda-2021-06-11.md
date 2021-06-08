@@ -5,8 +5,6 @@ Date/time of meeting 2021-06-11 11:00 BST
 # Agenda
 
 - Thetis how to (Lucas and Anastasia)
-
-- PR #242 (Joe)
  
 ## Date of next meeting
 
