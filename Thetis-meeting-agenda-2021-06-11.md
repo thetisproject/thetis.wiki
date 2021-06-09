@@ -5,6 +5,7 @@ Date/time of meeting 2021-06-11 11:00 BST
 # Agenda
 
 - Thetis how to (Lucas and Anastasia)
+- Update on wave-current interaction coupling and breaking parameterisations (Anastasia)
  
 ## Date of next meeting
 
