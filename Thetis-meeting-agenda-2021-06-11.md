@@ -35,4 +35,4 @@ Tuomas said that Academy of Finland as an EuroHPC call in the fall for which The
 
 ## Date of next meeting
 
-[2021-06-25 11:00 BST](./Thetis-meeting-agenda-2021-06-25)
+[2021-06-25 11:00 BST](./Thetis-meeting-agenda-2021-07-02)
