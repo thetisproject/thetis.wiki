@@ -4,6 +4,8 @@ Date/time of meeting 2021-07-02 11:00 BST
 
 # Agenda
 
+* Picard iteration for tracers (Joe)
+
 ## Date of next meeting
 
 [2021-07-23 11:00 BST](./Thetis-meeting-agenda-2021-07-23)
