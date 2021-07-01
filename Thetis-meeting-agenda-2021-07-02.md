@@ -5,6 +5,8 @@ Date/time of meeting 2021-07-02 11:00 BST
 # Agenda
 
 * Picard iteration for tracers (Joe)
+* Github Actions (David et al.)
+* HLLC fluxes (Tuomas)
 
 ## Date of next meeting
 
