@@ -7,6 +7,7 @@ Date/time of meeting 2021-07-02 11:00 BST
 * Picard iteration for tracers (Joe)
 * Github Actions (David et al.)
 * HLLC fluxes (Tuomas)
+* thetis_how_to - Thetis functionality regarding inputs/outputs (Lucas)
 
 ## Date of next meeting
 
