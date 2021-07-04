@@ -5,7 +5,7 @@ Date/time of meeting 2021-07-02 11:00 BST
 
 # Minutes
 
-participants: Maria, Lucas, Joe, Stephan, Tuomas (minutes)
+participants: Mariana, Lucas, Joe, Stephan, Tuomas (minutes)
 
 ## Picard iteration for tracers (Joe)
 
