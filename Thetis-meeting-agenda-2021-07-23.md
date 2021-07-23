@@ -10,6 +10,7 @@ Date/time of meeting 2021-07-23 11:00 BST
 
 * Implies a few API changes.
 
+## netCDF outputs for 2D fields [PR#255](https://github.com/thetisproject/thetis/pull/255)
 
 ## Date of next meeting
 
