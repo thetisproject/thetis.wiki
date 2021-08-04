@@ -1,1 +1,5 @@
-Welcome to the thetis wiki!
+Welcome to the Thetis wiki!
+
+[Instructions for making Thetis Zenodo releases](wiki/Instructions:-Thetis-Zenodo-release)
+
+[Meeting minutes](wiki/Thetis-meetings)
