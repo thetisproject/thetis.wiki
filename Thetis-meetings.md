@@ -1,9 +1,31 @@
-# Upcoming meeting agendas
+# Upcoming meetings
 
-[2020-04-17](./Thetis-meeting-agenda-2020-04-17).
+[2020-08-06](./Thetis-meeting-agenda-2020-08-06)
 
 # Past meeting minutes
 
-[2020-04-03](./Thetis-meeting-agenda-2020-04-03).
-
-[2020-03-20](./Thetis-meeting-agenda-20-03-2020).
+[2021-07-23](./Thetis-meeting-agenda-2021-07-23)\
+[2021-07-02](./Thetis-meeting-agenda-2021-07-02)\
+[2021-06-11](./Thetis-meeting-agenda-2021-06-11)\
+[2021-05-14](./Thetis-meeting-agenda-2021-05-14)\
+[2021-04-16](./Thetis-meeting-agenda-2021-04-16)\
+[2021-03-19](./Thetis-meeting-agenda-2021-03-19)\
+[2021-03-05](./Thetis-meeting-agenda-2021-03-05)\
+[2021-02-19](./Thetis-meeting-agenda-2021-02-19)\
+[2021-02-05](./Thetis-meeting-agenda-2021-02-05)\
+[2021-01-22](./Thetis-meeting-agenda-2021-01-22)\
+[2021-01-08](./Thetis-meeting-agenda-2021-01-08)\
+[2020-12-11](./Thetis-meeting-agenda-2020-12-11)\
+[2020-11-27](./Thetis-meeting-agenda-2020-11-27)\
+[2020-10-30](./Thetis-meeting-agenda-2020-10-30)\
+[2020-09-18](./Thetis-meeting-agenda-2020-09-18)\
+[2020-09-04](./Thetis-meeting-agenda-2020-09-04)\
+[2020-08-07](./Thetis-meeting-agenda-2020-08-07)\
+[2020-07-24](./Thetis-meeting-agenda-2020-07-24)\
+[2020-06-26](./Thetis-meeting-agenda-2020-06-26)\
+[2020-06-12](./Thetis-meeting-agenda-2020-06-12)\
+[2020-05-29](./Thetis-meeting-agenda-2020-05-29)\
+[2020-05-04](./Thetis-meeting-agenda-2020-05-04)\
+[2020-04-17](./Thetis-meeting-agenda-2020-04-17)\
+[2020-04-03](./Thetis-meeting-agenda-2020-04-03)\
+[2020-03-20](./Thetis-meeting-agenda-20-03-2020)
