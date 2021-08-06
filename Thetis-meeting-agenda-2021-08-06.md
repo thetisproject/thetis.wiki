@@ -10,4 +10,4 @@ Date/time of meeting 2021-08-06 11:00 BST
  
 ## Date of next meeting
 
-[2021-08-06 11:00 BST](./Thetis-meeting-agenda-2021-08-06)
+[2021-08-20 11:00 BST](./Thetis-meeting-agenda-2021-08-06)
