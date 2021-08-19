@@ -4,6 +4,8 @@ Date/time of meeting 2021-08-20 11:00 BST
 
 ## Agenda
 
+* [Advection-diffusion-reaction](https://github.com/thetisproject/thetis/pull/259) (Joe)
+
 ## Date of next meeting
 
 [2021-09-03 11:00 BST](./Thetis-meeting-agenda-2021-09-03)
