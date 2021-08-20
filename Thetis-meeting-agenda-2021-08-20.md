@@ -2,7 +2,9 @@ Date/time of meeting 2021-08-20 11:00 BST
 
 [Previous meeting minutes](./Thetis-meeting-agenda-2021-08-06)
 
-## Agenda
+## Minutes
+
+Present: Joe, Stephan, Anastasia, Tuomas (minutes)
 
 * [Advection-diffusion-reaction](https://github.com/thetisproject/thetis/pull/259) (Joe)
 
