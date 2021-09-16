@@ -4,6 +4,13 @@ Date/time of meeting 2021-09-17 11:00 BST
 
 ## Agenda
 
+### Monolithic tracer systems (Joe)
+
+* See https://github.com/thetisproject/thetis/pull/268.
+
+### Read tracer from yaml file (Joe)
+
+* See https://github.com/thetisproject/thetis/pull/267.
 
 ## Date of next meeting
 
