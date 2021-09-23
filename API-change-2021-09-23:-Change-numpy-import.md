@@ -1,1 +1,1 @@
-In PR #272 numpy is imported as `numpy` instead of `np` in the Thetis package.
+From PR #272 ownard, numpy is imported as `numpy` instead of `np` in the Thetis package.
