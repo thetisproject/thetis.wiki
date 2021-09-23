@@ -1,0 +1,1 @@
+In PR #272 numpy is imported as `numpy` instead of `np` in the Thetis package.
