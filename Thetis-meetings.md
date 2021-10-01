@@ -1,6 +1,6 @@
 # Upcoming meetings
 
-[2021-11-29](./Thetis-meeting-agenda-2021-11-29)
+[2021-10-29](./Thetis-meeting-agenda-2021-10-29)
 
 # Past meeting minutes
 
