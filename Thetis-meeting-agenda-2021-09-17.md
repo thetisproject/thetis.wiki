@@ -20,4 +20,4 @@ For parallel running SWAN is using ADCIRC and a precomputed mesh composition fil
 
 ## Date of next meeting
 
-[2021-10-29 11:00 BST](./Thetis-meeting-agenda-2021-10-29)
+[2021-11-12 11:00 GMT](./Thetis-meeting-agenda-2021-11-12)
