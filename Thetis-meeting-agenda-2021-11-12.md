@@ -4,6 +4,9 @@ Date/time of meeting 2021-11-12 11:00 GMT
 
 ## Agenda
 
+- Inverse modeling example (Tuomas)
+- HPC Europa applications (Joe/Tuomas)
+
 ## Date of next meeting
 
 [2021-11-26 11:00 GMT](./Thetis-meeting-agenda-2021-11-26)
