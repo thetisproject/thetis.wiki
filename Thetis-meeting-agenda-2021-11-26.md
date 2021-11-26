@@ -2,7 +2,9 @@ Date/time of meeting 2021-11-26 11:00 GMT
 
 [Previous meeting minutes](./Thetis-meeting-agenda-2021-11-12)
 
-## Agenda
+Present: Stephan, Anastasia, Joe, Matt
+
+## Minutes
 
 ### Water level simulation for the Baltic Sea with Thetis 2D
 
