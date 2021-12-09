@@ -5,6 +5,8 @@ Date/time of meeting 2021-12-10 11:00 GMT
 ## Agenda
 
 - Water level inversion (Tuomas)
+- Mesh adaptation (Joe)
+- Error estimators/indicators (Joe)
 
 ## Date of next meeting
 
