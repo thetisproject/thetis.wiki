@@ -4,6 +4,7 @@ Date/time of meeting 2022-01-07 11:00 GMT
 
 ## Agenda
 
+- Update on Baltic Sea water elevation inversion (Tuomas)
 
 ## Date of next meeting
 
