@@ -4,6 +4,7 @@ Date/time of meeting 2022-01-21 11:00 GMT
 
 ## Agenda
 
+- 2D Baltic water elevation simulation and friction optimization (Tuomas)
 
 ## Date of next meeting
 
