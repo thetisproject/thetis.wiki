@@ -5,7 +5,7 @@ Date/time of meeting 2022-02-04 11:00 GMT
 ## Agenda
 
 - Thetis 2D on the sphere vs. UTM coordinates (Tuomas)
-- Point evaluation on the sphere (Tuomas 
+- Point evaluation on the sphere (Tuomas)
 
 ## Date of next meeting
 
