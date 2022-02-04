@@ -12,4 +12,4 @@ Tuomas discussed the 2D Baltic Sea simulation results.
 
 ## Date of next meeting
 
-[2022-01-27 11:00 GMT](./Thetis-meeting-agenda-2022-01-27)
+[2022-02-04 11:00 GMT](./Thetis-meeting-agenda-2022-02-04)
