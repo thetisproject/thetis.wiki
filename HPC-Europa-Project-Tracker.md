@@ -1,0 +1,22 @@
+@jwallwork23 is doing a HPC-Europa research visit with @tkarna from 2022-02-14 - 2022-03-25, with project name "Adjoint-Based Inversion and Data Assimilation for Modelling Coastal Dynamics in the North Sea and Baltic Sea".
+
+This wiki page details the current state of this project, as well as future work to do.
+
+
+## Done:
+
+1. PR #277 (Tuomas) - Add various inversion tools and a simple inversion example in a 2D channel.
+2. PR #292 (Tuomas) - Update forcings for the Baltic Sea application.
+
+## In progress:
+
+* PR #295 (Joe) - Add a tsunami source inversion example for the 2011 Tohoku tsunami.
+* PR #297 (Joe) - Run the 2D channel inversion example on CI.
+
+## To do:
+
+* Compare more source models in the tsunami source inversion example.
+* Use wetting-and-drying in the tsunami source inversion example.
+* Add a Baltic Sea inversion example.
+* Add error indicators for Thetis' shallow water model.
+* Apply goal-oriented mesh adaptation to the Baltic Sea example.
