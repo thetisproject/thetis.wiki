@@ -15,6 +15,7 @@ This wiki page details the current state of this project, as well as future work
 
 ## To do:
 
+* Annotate slope limiters and anything else in Thetis that uses `par_loop`s.
 * Compare more source models in the tsunami source inversion example.
 * Use wetting-and-drying in the tsunami source inversion example.
 * Add a Baltic Sea inversion example.
