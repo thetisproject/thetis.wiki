@@ -7,10 +7,10 @@ This wiki page details the current state of this project, as well as future work
 
 1. PR #277 (Tuomas) - Add various inversion tools and a simple inversion example in a 2D channel.
 2. PR #292 (Tuomas) - Update forcings for the Baltic Sea application.
+3. PR #295 (Joe) - Add a tsunami source inversion example for the 2011 Tohoku tsunami.
 
 ## In progress:
 
-* PR #295 (Joe) - Add a tsunami source inversion example for the 2011 Tohoku tsunami.
 * PR #297 (Joe) - Run the 2D channel inversion example on CI.
 
 ## To do:
