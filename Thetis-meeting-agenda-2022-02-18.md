@@ -7,10 +7,10 @@ Date/time of meeting 2022-02-18 11:00 GMT
 * Updates on HPC-Europa (Joe/Tuomas)
 
 * Monolithic tracer (Joe)
-- See #298
+  - See #298
 
 * Loading tracers from YAML (Joe)
-- See #267
+  - See #267
 
 ## Date of next meeting
 
