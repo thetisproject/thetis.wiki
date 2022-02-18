@@ -16,13 +16,13 @@ This wiki page details the current state of this project, as well as future work
 
 ## To do:
 
-
 * Invert for initial condition in North Sea/Baltic Sea.
 * Add a simplified North Sea inversion example to Thetis.
 * Add error indicators for Thetis' shallow water model.
 * Apply goal-oriented mesh adaptation to the Baltic Sea example.
 
-Maybes:
+Bonuses:
+
 * Annotate slope limiters and anything else in Thetis that uses `par_loop`s.
 * Compare more source models in the tsunami source inversion example.
 * Use wetting-and-drying in the tsunami source inversion example.
