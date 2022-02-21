@@ -9,10 +9,11 @@ This wiki page details the current state of this project, as well as future work
 2. [PR #292](https://github.com/thetisproject/thetis/pull/292) (Tuomas) - Update forcings for the Baltic Sea application.
 3. [PR #295](https://github.com/thetisproject/thetis/pull/295) (Joe) - Add a tsunami source inversion example for the 2011 Tohoku tsunami.
 4. [PR #297](https://github.com/thetisproject/thetis/pull/297) (Joe) - Run the 2D channel inversion example on CI.
+5. [PR #299](https://github.com/thetisproject/thetis/pull/299) (Joe) - Fix Tohoku example in parallel case.
 
 ## In progress:
 
-* [PR #299](https://github.com/thetisproject/thetis/pull/299) (Joe) - Fix Tohoku example in parallel case.
+*
 
 ## To do:
 
