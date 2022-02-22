@@ -13,12 +13,13 @@ This wiki page details the current state of this project, as well as future work
 
 ## In progress:
 
-* [PR #300](https://github.com/thetisproject/thetis/pull/300) (Joe) - Cost function weighted by variance in timeseries
+* [PR #300](https://github.com/thetisproject/thetis/pull/300) (Joe) - Cost function weighted by variance in timeseries.
+* Add more source models for the Tohoku inversion - see branch [tohoku](https://github.com/thetisproject/thetis/tree/tohoku).
+* Add a simplified North Sea inversion example to Thetis - see branch [north-sea](https://github.com/thetisproject/thetis/tree/north-sea).
 
 ## To do:
 
 * Invert for initial condition in North Sea/Baltic Sea.
-* Add a simplified North Sea inversion example to Thetis.
 * Add error indicators for Thetis' shallow water model.
 * Apply goal-oriented mesh adaptation to the Baltic Sea example.
 
