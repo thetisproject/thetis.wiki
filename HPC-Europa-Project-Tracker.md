@@ -13,7 +13,7 @@ This wiki page details the current state of this project, as well as future work
 
 ## In progress:
 
-*
+* [PR #300](https://github.com/thetisproject/thetis/pull/300) (Joe) - Cost function weighted by variance in timeseries
 
 ## To do:
 
