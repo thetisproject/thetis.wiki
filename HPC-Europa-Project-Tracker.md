@@ -10,10 +10,10 @@ This wiki page details the current state of this project, as well as future work
 3. [PR #295](https://github.com/thetisproject/thetis/pull/295) (Joe) - Add a tsunami source inversion example for the 2011 Tohoku tsunami.
 4. [PR #297](https://github.com/thetisproject/thetis/pull/297) (Joe) - Run the 2D channel inversion example on CI.
 5. [PR #299](https://github.com/thetisproject/thetis/pull/299) (Joe) - Fix Tohoku example in parallel case.
+6. [PR #300](https://github.com/thetisproject/thetis/pull/300) (Joe) - Cost function weighted by variance in timeseries.
 
 ## In progress:
 
-* [PR #300](https://github.com/thetisproject/thetis/pull/300) (Joe) - Cost function weighted by variance in timeseries.
 * [PR #302](https://github.com/thetisproject/thetis/pull/302) (Joe) - Add more source models for the Tohoku inversion.
 * Add a simplified North Sea inversion example to Thetis - see branch [north-sea](https://github.com/thetisproject/thetis/tree/north-sea).
 
