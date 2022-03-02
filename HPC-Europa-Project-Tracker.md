@@ -15,7 +15,7 @@ This wiki page details the current state of this project, as well as future work
 ## In progress:
 
 * [PR #302](https://github.com/thetisproject/thetis/pull/302) (Joe) - Add more source models for the Tohoku inversion.
-* Add a simplified North Sea inversion example to Thetis - see branch [north-sea](https://github.com/thetisproject/thetis/tree/north-sea).
+* [PR #303](https://github.com/thetisproject/thetis/pull/303) (Joe) - Add a simplified North Sea inversion example to Thetis.
 
 ## To do:
 
