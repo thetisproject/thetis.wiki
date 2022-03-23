@@ -12,19 +12,20 @@ This wiki page details the current state of this project, as well as future work
 5. [PR #299](https://github.com/thetisproject/thetis/pull/299) (Joe) - Fix Tohoku example in parallel case.
 6. [PR #300](https://github.com/thetisproject/thetis/pull/300) (Joe) - Cost function weighted by variance in timeseries.
 7. [PR #302](https://github.com/thetisproject/thetis/pull/302) (Joe) - Add more source models for the Tohoku inversion.
+8. [PR #303](https://github.com/thetisproject/thetis/pull/303) (Joe) - Add a simplified North Sea inversion example to Thetis.
 
 ## In progress:
 
-* [PR #303](https://github.com/thetisproject/thetis/pull/303) (Joe) - Add a simplified North Sea inversion example to Thetis.
+* [PR #306](https://github.com/thetisproject/thetis/pull/306) (Joe) - Subtract initial elevation from bathymetry for the Tohoku tsunami.
 
 ## To do:
 
-* Invert for initial condition in North Sea/Baltic Sea.
 * Add error indicators for Thetis' shallow water model.
 * Apply goal-oriented mesh adaptation to the Baltic Sea example.
 
 Bonuses:
 
+* Invert for initial condition in North Sea/Baltic Sea.
 * Annotate slope limiters and anything else in Thetis that uses `par_loop`s.
 * Compare more source models in the tsunami source inversion example.
 * Use wetting-and-drying in the tsunami source inversion example.
