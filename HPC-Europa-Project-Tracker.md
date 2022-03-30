@@ -13,10 +13,11 @@ This wiki page details the current state of this project, as well as future work
 6. [PR #300](https://github.com/thetisproject/thetis/pull/300) (Joe) - Cost function weighted by variance in timeseries.
 7. [PR #302](https://github.com/thetisproject/thetis/pull/302) (Joe) - Add more source models for the Tohoku inversion.
 8. [PR #303](https://github.com/thetisproject/thetis/pull/303) (Joe) - Add a simplified North Sea inversion example to Thetis.
+9. [PR #306](https://github.com/thetisproject/thetis/pull/306) (Joe) - Subtract initial elevation from bathymetry for the Tohoku tsunami.
 
 ## In progress:
 
-* [PR #306](https://github.com/thetisproject/thetis/pull/306) (Joe) - Subtract initial elevation from bathymetry for the Tohoku tsunami.
+* [PR #308](https://github.com/thetisproject/thetis/pull/308) (Joe) - Add Okada source model for the Tohoku inversion.
 
 ## To do:
 
