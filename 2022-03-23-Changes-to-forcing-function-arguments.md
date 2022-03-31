@@ -1,0 +1,3 @@
+[PR #303](https://github.com/thetisproject/thetis/pull/303) changed the behaviour of forcing classes such as [``TPXOTidalBoundaryForcing``](https://thetisproject.org/thetis.html?highlight=tpxo#thetis.forcing.TPXOTidalBoundaryForcing) so that they accept a coordinate system, as opposed to a function transferring between coordinate systems. The same argument slot is used (the third argument in the case of ``TPXOTidalBoundaryForcing``).
+
+The new usage is demonstrated in the [North Sea tidal model demo](https://thetisproject.org/demos/demo_2d_north_sea.py.html).
