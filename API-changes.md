@@ -1,4 +1,4 @@
-[2022-04-22: Added `simulation_initial_date` option](./API-change-2022-04-22-Added-simulation_initial_date-option)\
+[2022-04-22: Added simulation_initial_date option](./API-change-2022-04-22-Added-simulation_initial_date-option)\
 [2022-04-20: Changes to forcing function arguments](./API-change-2022-04-20-Changes-to-forcing-function-arguments)\
 [2022-03-23: Changes to forcing function arguments](./API-change-2022-03-23-Changes-to-forcing-function-arguments)\
 [2021-09-23: Change numpy import](./API-change-2021-09-23:-Change-numpy-import)\
