@@ -1,6 +1,6 @@
 # Upcoming meetings
 
-[2022-05-20](./Thetis-meeting-agenda-2022-02-04)
+[2022-05-20](./Thetis-meeting-agenda-2022-05-02)
 
 # Past meeting minutes
 
