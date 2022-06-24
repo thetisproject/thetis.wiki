@@ -14,18 +14,12 @@ This wiki page details the current state of this project, as well as future work
 7. [PR #302](https://github.com/thetisproject/thetis/pull/302) (Joe) - Add more source models for the Tohoku inversion.
 8. [PR #303](https://github.com/thetisproject/thetis/pull/303) (Joe) - Add a simplified North Sea inversion example to Thetis.
 9. [PR #306](https://github.com/thetisproject/thetis/pull/306) (Joe) - Subtract initial elevation from bathymetry for the Tohoku tsunami.
+10. [PR #308](https://github.com/thetisproject/thetis/pull/308) (Joe) - Add Okada source model for the Tohoku inversion.
+11. [PR #315](https://github.com/thetisproject/thetis/pull/315) (Joe) - Dual weighted residual error indicators
 
-## In progress:
+## Future work:
 
-* [PR #308](https://github.com/thetisproject/thetis/pull/308) (Joe) - Add Okada source model for the Tohoku inversion.
-
-## To do:
-
-* Add error indicators for Thetis' shallow water model.
 * Apply goal-oriented mesh adaptation to the Baltic Sea example.
-
-Bonuses:
-
 * Invert for initial condition in North Sea/Baltic Sea.
 * Annotate slope limiters and anything else in Thetis that uses `par_loop`s.
 * Compare more source models in the tsunami source inversion example.
