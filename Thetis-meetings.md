@@ -1,9 +1,17 @@
-# Upcoming meetings
+# Monthly meetings
 
-[2022-05-20](./Thetis-meeting-agenda-2022-05-20)
+To join the monthly Thetis meetings please request access to the Google Group: https://groups.google.com/u/1/a/york.ac.uk/g/thetis-users-group. Note that you can add a Google Account to an existing non-Gmail account. The purpose of the group is solely to add the meeting to your calendar. 
+
+The meetings take place via Zoom and are always **the final Tuesday of the month at 14:00 (Europe/London)**. We typically discuss the status of Issues and Pull Requests, as well as often having a Speaker to discuss their work.
+
+
+***
 
 # Past meeting minutes
 
+Note that meetings re-started in 2025 to connect Thetis users across different institutions, and we no longer take minutes.
+
+[2022-05-20](./Thetis-meeting-agenda-2022-05-20)\
 [2022-02-04](./Thetis-meeting-agenda-2022-02-04)\
 [2022-01-21](./Thetis-meeting-agenda-2022-01-21)\
 [2022-01-07](./Thetis-meeting-agenda-2022-01-07)\
