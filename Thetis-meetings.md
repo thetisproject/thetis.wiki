@@ -4,6 +4,7 @@ To join the monthly Thetis meetings please request access to the Google Group: h
 
 The meetings take place via Zoom and are always **the final Tuesday of the month at 14:00 (Europe/London)**. We typically discuss the status of Issues and Pull Requests, as well as often having a Speaker to discuss their work.
 
+Once a member of the group [you can access a shared Google Drive](https://drive.google.com/drive/u/1/folders/0AHuT9TEI_j3cUk9PVA) which contains some slides from previous meetings, etc.
 
 ***
 
